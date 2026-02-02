@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Animal - Przychodnia Weterynaryjna Częstochowa | Leczenie Zwierząt</title>
+
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Przychodnia Weterynaryjna Animal w Częstochowie. Kompleksowa opieka weterynaryjna, diagnostyka, chirurgia, profilaktyka. Doświadczeni lekarze weterynarii. ul. POW 33, tel. 34 361-36-24.">
+  <meta name="keywords" content="weterynarz częstochowa, przychodnia weterynaryjna, leczenie zwierząt, szczepienia psów, szczepienia kotów, chirurgia weterynaryjna, RTG zwierząt, USG zwierząt, Animal częstochowa">
+  <meta name="author" content="Przychodnia Weterynaryjna Animal">
+  <meta name="robots" content="index, follow">
+  <meta name="geo.region" content="PL-SL">
+  <meta name="geo.placename" content="Częstochowa">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://animal-vet.pl/">
+  <meta property="og:title" content="Animal - Przychodnia Weterynaryjna Częstochowa">
+  <meta property="og:description" content="Kompleksowa opieka weterynaryjna w Częstochowie. Diagnostyka, chirurgia, profilaktyka. Doświadczeni lekarze weterynarii.">
+  <meta property="og:image" content="/assets/logoVet1.png">
+  <meta property="og:locale" content="pl_PL">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Animal - Przychodnia Weterynaryjna Częstochowa">
+  <meta name="twitter:description" content="Kompleksowa opieka weterynaryjna w Częstochowie. Diagnostyka, chirurgia, profilaktyka.">
+
+  <!-- Canonical URL -->
+  <link rel="canonical" href="https://animal-vet.pl/">
+
+  <!-- Schema.org Local Business Markup -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "VeterinaryCare",
+    "name": "Animal - Przychodnia Weterynaryjna",
+    "image": "/assets/logoVet1.png",
+    "url": "https://animal-vet.pl",
+    "telephone": "+48343613624",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "ul. POW 33",
+      "addressLocality": "Częstochowa",
+      "postalCode": "42-217",
+      "addressCountry": "PL"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 50.820546,
+      "longitude": 19.120127
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "09:00",
+        "closes": "19:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Saturday",
+        "opens": "09:00",
+        "closes": "14:00"
+      }
+    ],
+    "priceRange": "$$"
+  }
+  </script>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #ffffff;
+      color: #1e293b;
+    }
+    h1, h2, h3, h4, .font-serif {
+      font-family: 'Playfair Display', serif;
+    }
+    /* Custom scrollbar for webkit */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #f1f5f9;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #94a3b8;
+    }
+    /* Animations */
+    @keyframes slideInRight {
+      0% {
+        opacity: 0;
+        transform: translateX(50px);
+      }
+      100% {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+    @keyframes slideInUp {
+      0% {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    .animate-slide-right {
+      animation: slideInRight 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+      opacity: 0; /* Start hidden */
+    }
+    .animate-slide-up {
+      animation: slideInUp 0.6s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+      opacity: 0;
+    }
+    .delay-100 { animation-delay: 100ms; }
+    .delay-200 { animation-delay: 200ms; }
+    .delay-300 { animation-delay: 300ms; }
+    .delay-500 { animation-delay: 500ms; }
+
+    /* --- PREMIUM INFINITE MESH BACKGROUND --- */
+    
+    .bg-infinite-flow {
+      background-color: #ffffff;
+      background-image: 
+        /* Top Left: Seafoam Sparkle Highlight */
+        radial-gradient(circle at 10% 10%, #E0F2F1 0%, transparent 45%),
+        /* Top Right: Mint Tint Highlight */
+        radial-gradient(circle at 90% 15%, #F1F8E9 0%, transparent 45%),
+        /* Bottom Right: Deep Emerald Lowlight "Cloud" */
+        radial-gradient(circle at 95% 95%, rgba(27, 94, 32, 0.06) 0%, transparent 50%),
+        /* Mid Left: Soft Wash */
+        radial-gradient(circle at 5% 50%, #E0F2F1 0%, transparent 40%),
+        /* Center White Silk Base */
+        radial-gradient(circle at 50% 50%, #FFFFFF 0%, transparent 80%);
+      background-attachment: fixed; /* Parallax-like feel */
+      background-size: 100% 100%;
+    }
+
+    /* Footer: Deep Emerald Liquid Gradient */
+    .bg-liquid-footer {
+      background-color: #0f1c13;
+      background-image: 
+        radial-gradient(circle at 100% 0%, #1B3022 0%, transparent 40%),
+        radial-gradient(circle at 0% 100%, #15291b 0%, transparent 40%),
+        linear-gradient(135deg, #1B3022 0%, #0a140d 100%);
+    }
+
+    /* ELITE PLUS PATTERN (Requested for Trust Section) */
+    .bg-elite-plus {
+      background-color: #0B1812; /* Darker elite green base */
+      background-image: 
+        /* The Plus Pattern using SVG Data URI for sharpness */
+        url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23ffffff' fill-opacity='0.03' fill-rule='evenodd'%3E%3Cpath d='M20 38v-2h2v2h-2zm0-36V0h2v2h-2zM0 20v-2h2v2H0zm38 0v-2h2v2h-2z'/%3E%3C/g%3E%3C/svg%3E"),
+        /* Subtle deep gradient overlay */
+        radial-gradient(circle at 80% 20%, rgba(16, 185, 129, 0.15) 0%, transparent 50%),
+        radial-gradient(circle at 0% 100%, rgba(6, 78, 59, 0.4) 0%, transparent 50%);
+    }
+
+    /* --- SMART NAVIGATION STYLES --- */
+
+    /* Base Transition for all nav states */
+    .nav-transition {
+      transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1), 
+                  background-color 0.5s ease, 
+                  backdrop-filter 0.5s ease,
+                  box-shadow 0.5s ease,
+                  opacity 0.4s ease;
+    }
+
+    /* State 1: Top (Transparent) */
+    .nav-transparent {
+      background: transparent;
+      box-shadow: none;
+      border-bottom: 1px solid transparent;
+      backdrop-filter: none;
+    }
+
+    /* State 2: Hidden (Scrolling out) */
+    .nav-hidden {
+      transform: translateY(-100%);
+      opacity: 0;
+    }
+
+    /* State 3: Re-Appear (Glass Premium) */
+    .nav-glass-premium {
+      background: rgba(255, 255, 255, 0.85);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border-bottom: 1px solid rgba(27, 48, 34, 0.05);
+      box-shadow: 0 4px 30px rgba(0, 0, 0, 0.02);
+      transform: translateY(0);
+      opacity: 1;
+    }
+
+    /* --- UI ELEMENT: NAV LINKS (Right-to-Left) --- */
+    .nav-link-animated {
+      position: relative;
+      color: #475569; /* slate-600 */
+      transition: color 0.3s ease;
+    }
+    .nav-link-animated:hover,
+    .nav-link-animated.active-link {
+      color: #1B3022; /* Elite Green */
+    }
+    .nav-link-animated::after {
+      content: '';
+      position: absolute;
+      bottom: -4px;
+      right: 0; /* Anchor to RIGHT */
+      width: 0%;
+      height: 2px; /* 2px Green Underline */
+      background-color: #1B3022;
+      transition: width 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    .nav-link-animated:hover::after,
+    .nav-link-animated.active-link::after {
+      width: 100%; /* Grows to left */
+    }
+
+    /* --- UI ELEMENT: GHOST BUTTONS --- */
+    .btn-premium-ghost {
+      background-color: transparent;
+      border: 1.5px solid #1B3022;
+      color: #1B3022;
+      transition: all 0.3s ease-in-out;
+      position: relative;
+      overflow: hidden;
+      z-index: 1;
+    }
+    .btn-premium-ghost:hover {
+      background-color: #1B3022;
+      color: #ffffff;
+      box-shadow: 0 10px 15px -3px rgba(27, 48, 34, 0.15);
+      transform: translateY(-1px);
+    }
+
+    /* --- SYNCHRONIZED PREMIUM GLASS CARDS --- */
+
+    /* The Base Glass Card */
+    .glass-card {
+      /* Initial Glass State: Blur 15px, Transparent Border, Inner Glow */
+      background: rgba(255, 255, 255, 0.65);
+      backdrop-filter: blur(15px);
+      -webkit-backdrop-filter: blur(15px);
+      border: 1px solid rgba(255, 255, 255, 0.6);
+      box-shadow: 
+        0 4px 15px rgba(0, 0, 0, 0.02),
+        inset 0 0 20px rgba(255, 255, 255, 0.6); /* Inner Glow */
+      
+      /* Premium Smooth Transition */
+      transition: all 0.5s cubic-bezier(0.34, 1.56, 0.64, 1); /* Custom bouncy feel */
+    }
+    
+    /* Hover State: Vibrant Green Gradient + Sparkle Lift */
+    .glass-card:hover {
+      /* Linear Gradient: Seafoam -> Pale Emerald */
+      background: linear-gradient(135deg, #E0F2F1 0%, #C8E6C9 100%);
+      border-color: rgba(255, 255, 255, 0.9);
+      transform: translateY(-8px) scale(1.01); /* Lift & Slight Scale */
+      box-shadow: 
+        0 25px 50px -12px rgba(27, 94, 32, 0.15), /* Soft Long Shadow */
+        0 0 20px rgba(255, 255, 255, 0.6); /* Sparkle Bloom */
+    }
+    
+    .glass-card-dark {
+      background: rgba(27, 48, 34, 0.85); /* Dark Emerald Glass */
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+    }
+
+    /* --- GLOBAL SCROLL REVEAL ENGINE --- */
+
+    /* Base Class for Animated Elements */
+    .reveal-on-scroll {
+      opacity: 0;
+      transition: opacity 1s cubic-bezier(0.2, 0.8, 0.2, 1), 
+                  transform 1s cubic-bezier(0.2, 0.8, 0.2, 1);
+      will-change: opacity, transform;
+    }
+
+    /* Direction: Slide Up (Default) */
+    .reveal-on-scroll.fade-up {
+      transform: translateY(50px);
+    }
+
+    /* Direction: Slide From Left (For Text) */
+    .reveal-on-scroll.from-left {
+      transform: translateX(-80px); /* Increased for dramatic flow */
+    }
+
+    /* Direction: Slide From Right (For Cards) */
+    .reveal-on-scroll.from-right {
+      transform: translateX(80px); /* Increased for dramatic flow */
+    }
+
+    /* ACTIVE STATE (Applied by JS) */
+    .reveal-on-scroll.reveal-active {
+      opacity: 1;
+      transform: translate(0, 0);
+    }
+
+    /* Staggering Delays for Sequential Cards */
+    .stagger-1 { transition-delay: 150ms; }
+    .stagger-2 { transition-delay: 300ms; }
+    .stagger-3 { transition-delay: 450ms; }
+
+    /* Badge Shine Animation */
+    @keyframes shine {
+      0% { background-position: 200% center; }
+      100% { background-position: -200% center; }
+    }
+    .hover-shine:hover {
+      background: linear-gradient(to right, rgba(255,255,255,0.05) 20%, rgba(255,255,255,0.2) 40%, rgba(255,255,255,0.05) 80%);
+      background-size: 200% auto;
+      animation: shine 1.5s linear infinite;
+    }
+  </style>
+  <link rel="stylesheet" href="/index.css">
+</head>
+<body>
+  <app-root></app-root>
+</body>
+</html>
